@@ -1,0 +1,17 @@
+panel,selection,position,scan,on,missing,signed_count,fractional_recurrent_count
+all101,best_three,1,23,50,20,50,0.00000000
+all101,best_three,2,43,5,9,-14,0.00000000
+all101,best_three,3,55,50,8,50,0.00000000
+all101,best_any,1,23,50,20,50,1.50000000
+all101,best_any,2,43,5,9,-14,1.50000000
+all101,best_any,3,55,50,8,50,1.50000000
+all101,best_any,4,74,3,6,-9,1.50000000
+all101,best_any,5,82,27,11,27,1.50000000
+complete45,best_three,1,23,25,0,25,4.00000000
+complete45,best_three,2,42,1,0,-1,4.00000000
+complete45,best_three,3,52,25,0,25,4.00000000
+complete45,best_any,1,23,25,0,25,7.50000000
+complete45,best_any,2,42,1,0,-1,7.50000000
+complete45,best_any,3,52,25,0,25,7.50000000
+complete45,best_any,4,74,2,0,-2,7.50000000
+complete45,best_any,5,81,13,0,13,7.50000000

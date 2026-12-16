@@ -1,0 +1,6 @@
+config,calibration_scope,v_max,v_gap_max,max_entries,max_exits,max_gaps,true_events,laptrack_gapclose_events,laptrack_nogap_events,lp_lb,lp_ub,min_optimal,max_optimal,verdict,lp_runtime_sec
+3D_exact_budgets,same_embryo_background_disjoint,11.902,4.908,32.0,85.0,49,89,90,93,35,101,True,True,CERTIFIED_POSITIVE_WIDE,44.9
+3D_slack_25pct,same_embryo_background_disjoint,11.902,4.908,40.0,106.0,61,89,90,93,25,109,True,True,CERTIFIED_POSITIVE_WIDE,54.66
+2D_exact_budgets,same_embryo_background_disjoint,7.154,4.91,32.0,85.0,49,89,93,97,39,100,True,True,CERTIFIED_POSITIVE_WIDE,58.52
+2D_slack_25pct,same_embryo_background_disjoint,7.154,4.91,40.0,106.0,61,89,93,97,28,108,True,True,CERTIFIED_POSITIVE_WIDE,68.61
+3D_unconstrained_birth_death,same_embryo_background_disjoint,11.902,4.908,,,49,89,90,93,0,702,True,True,UNIDENTIFIABLE_ZERO_COMPATIBLE,22.02

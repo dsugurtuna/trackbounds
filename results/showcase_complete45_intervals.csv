@@ -1,0 +1,13 @@
+method,calibration_scope,limit_value,stride,T_frames,N_cells,true_events,tracker_hungarian_events,tracker_wrong_links,lp_lb,lp_ub,milp_lb,milp_ub,verdict,lp_runtime_sec
+3D_other56_max,same_embryo_disjoint_tracks,11.222197984996463,1,90,45,40,40,0,31,44,31.0,44.0,CERTIFIED_POSITIVE_WIDE,0.438
+3D_other56_mean,same_embryo_disjoint_tracks,1.3649537570916115,1,90,45,40,40,0,32,44,,,CERTIFIED_POSITIVE_WIDE,1.785
+2D_other56_max,same_embryo_disjoint_tracks,6.765170064243052,1,90,45,40,40,12,30,44,,,CERTIFIED_POSITIVE_WIDE,0.356
+3D_other56_max,same_embryo_disjoint_tracks,11.222197984996463,2,45,45,40,40,0,12,44,,,CERTIFIED_POSITIVE_WIDE,1.349
+3D_other56_mean,same_embryo_disjoint_tracks,1.3649537570916115,2,45,45,40,40,0,14,45,,,CERTIFIED_POSITIVE_WIDE,5.36
+2D_other56_max,same_embryo_disjoint_tracks,6.765170064243052,2,45,45,40,41,12,20,44,,,CERTIFIED_POSITIVE_WIDE,0.929
+3D_other56_max,same_embryo_disjoint_tracks,11.222197984996463,3,30,45,39,39,0,1,45,,,CERTIFIED_POSITIVE_WIDE,1.982
+3D_other56_mean,same_embryo_disjoint_tracks,1.3649537570916115,3,30,45,39,39,0,7,45,,,CERTIFIED_POSITIVE_WIDE,6.772
+2D_other56_max,same_embryo_disjoint_tracks,6.765170064243052,3,30,45,39,40,12,8,45,,,CERTIFIED_POSITIVE_WIDE,1.274
+3D_other56_max,same_embryo_disjoint_tracks,11.222197984996463,4,23,45,39,39,0,0,45,,,UNIDENTIFIABLE_ZERO_COMPATIBLE,3.882
+3D_other56_mean,same_embryo_disjoint_tracks,1.3649537570916115,4,23,45,39,39,0,3,45,,,CERTIFIED_POSITIVE_WIDE,6.242
+2D_other56_max,same_embryo_disjoint_tracks,6.765170064243052,4,23,45,39,39,14,0,45,,,UNIDENTIFIABLE_ZERO_COMPATIBLE,2.363

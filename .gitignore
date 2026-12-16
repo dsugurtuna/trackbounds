@@ -1,0 +1,16 @@
+# Python / environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Large external datasets (641 MB; download locally when running experiments)
+data/
+
+# Local OS / scratch outputs
+.DS_Store
+results/examples/cli_witnesses/

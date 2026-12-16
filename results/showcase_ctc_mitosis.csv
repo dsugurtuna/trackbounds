@@ -1,0 +1,9 @@
+benchmark,calibration_scope,stride,dt_minutes,query,division_inheritance,budget_type,n_frames,n_detections,true_events,true_divisions,laptrack_split_events,laptrack_split_divisions,laptrack_nosplit_events,lp_lb,lp_ub,verdict,lp_runtime_sec
+reactivation(gap=3)_inherit_L1,cross_movie_independent_hela02,1,5,reactivation(gap=3),inherit,L1+Linf,92,8639,43,94,44,109,48,1,163,CERTIFIED_POSITIVE_WIDE,59.52
+reactivation(gap=3)_inherit_Linf,cross_movie_independent_hela02,1,5,reactivation(gap=3),inherit,Linf_only,92,8639,43,94,44,109,48,1,210,CERTIFIED_POSITIVE_WIDE,18.99
+reactivation(gap=3)_reset_L1,cross_movie_independent_hela02,1,5,reactivation(gap=3),reset,L1+Linf,92,8639,55,94,52,109,48,0,138,UNIDENTIFIABLE_ZERO_COMPATIBLE,31.62
+switch(0->1)_inherit_L1,cross_movie_independent_hela02,1,5,switch(0->1),inherit,L1+Linf,92,8639,40,94,38,109,69,10,192,CERTIFIED_POSITIVE_WIDE,21.79
+switch(0->1)_inherit_Linf,cross_movie_independent_hela02,1,5,switch(0->1),inherit,Linf_only,92,8639,40,94,38,109,69,10,253,CERTIFIED_POSITIVE_WIDE,8.65
+persistence(len=3)_inherit_L1,cross_movie_independent_hela02,1,5,"persistence(len=3,val=1)",inherit,L1+Linf,92,8639,37,94,37,109,53,6,146,CERTIFIED_POSITIVE_WIDE,22.88
+reactivation(gap=3)_stride2_L1,cross_movie_independent_hela02,2,10,reactivation(gap=3),inherit,L1+Linf,46,4297,38,91,44,109,37,0,196,UNIDENTIFIABLE_ZERO_COMPATIBLE,62.35
+reactivation(gap=3)_stride3_L1,cross_movie_independent_hela02,3,15,reactivation(gap=3),inherit,L1+Linf,31,2888,27,90,34,101,29,0,189,UNIDENTIFIABLE_ZERO_COMPATIBLE,64.24
