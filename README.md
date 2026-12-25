@@ -1,5 +1,9 @@
 # trackbounds
 
+[![CI](https://github.com/dsugurtuna/trackbounds/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dsugurtuna/trackbounds/actions/workflows/ci.yml)
+
+Software that tracks cells in a microscope film makes one best guess about which cell is which. When cells divide, touch or leave the picture, that guess can be wrong. `trackbounds` works out the lowest and the highest answer that still fit what the film shows. If the two are far apart, your result hangs on the guess. It won't replace a tracker.
+
 **Certified `[min, max]` intervals on single-cell biological event counts across all physically feasible cell trackings.**
 
 Single-cell trackers return one best-guess lineage forest. When cells divide, enter or leave the field of view, skip frames, or crowd together, small linking ambiguities can inflate or erase biological conclusions—such as whether a gene reactivates, switches states, or persists above a threshold.
